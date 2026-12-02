@@ -1,0 +1,9 @@
+{
+  "repoOwner": "terrapkg",
+  "repoName": "builder",
+  "resetAuthor": true,
+  "targetBranchChoices": ["frawhide", "f45", "f44", "f43"],
+  "branchLabelMapping": {
+    "^sync-(.+)$": "$1"
+  }
+}
