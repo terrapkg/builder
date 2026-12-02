@@ -2,7 +2,7 @@
   "repoOwner": "terrapkg",
   "repoName": "builder",
   "resetAuthor": true,
-  "targetBranchChoices": ["frawhide", "um45", "um44", "um43"],
+  "targetBranchChoices": ["frawhide", "f45", "f44", "f43"],
   "branchLabelMapping": {
     "^sync-(.+)$": "$1"
   }
