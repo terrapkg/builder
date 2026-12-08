@@ -16,6 +16,10 @@ jobs:
       image: quay.io/fedora/fedora:latest
     if: github.event.pull_request.merged
     steps:
+      - name: Install dependencies
+        run: |
+          dnf install -y git
+      
       - name: Install SSH signing key
         run: |
           mkdir -p ${{ runner.temp }}
