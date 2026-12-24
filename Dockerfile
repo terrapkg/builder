@@ -2,9 +2,32 @@ FROM registry.fedoraproject.org/fedora-minimal:45
 
 COPY dnf.conf /etc/dnf/dnf.conf
 
-RUN dnf in -y --nogpgcheck --repo=terra terra-gpg-keys && \
-    dnf up -y && \
-    dnf swap -y systemd-standalone-sysusers systemd && \
-    dnf in -y terra-mock-configs terra-cli-tools terra-cabal-freeze subatomic-cli anda{,-srpm-macros} terra-appstream-helper mock-scm \
-        gh wget less podman fuse-overlayfs dnf5-plugins util-linux-script lld mold sudo jq cargo4rpm oglyad meson @buildsys-build nosync && \
-    dnf clean packages dbcache
+RUN dnf install -y --nogpgcheck --repo=terra terra-gpg-keys && \
+dnf update -y --refresh && \
+dnf swap -y systemd-standalone-sysusers systemd && \
+dnf install -y \
+anda \
+anda-srpm-macros \
+cargo4rpm \
+dnf5-plugins \
+fuse-overlayfs \
+gh \
+jq \
+less \
+lld \
+meson \
+mock-scm \
+mold \
+nosync \
+oglyad \
+podman \
+rpmspecfmt \
+subatomic-cli \
+sudo \
+terra-appstream-helper \
+terra-cabal-freeze \
+terra-cli-tools \
+terra-mock-configs  \
+wget \
+@buildsys-build && \
+dnf clean packages dbcache
