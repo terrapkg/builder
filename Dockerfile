@@ -29,7 +29,7 @@ sudo \
 terra-appstream-helper \
 terra-cabal-freeze \
 terra-cli-tools \
-terra-mock-configs  \
+terra-mock-configs \
 terra-srpm-macros-all \
 wget \
 @buildsys-build && \
