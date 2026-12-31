@@ -18,7 +18,7 @@ jobs:
     steps:
       - name: Install dependencies
         run: |
-          dnf install -y git-core
+          dnf install -y git-core --setopt=install_weak_deps=False
       
       - name: Install SSH signing key
         run: |
