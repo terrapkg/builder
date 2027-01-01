@@ -11,8 +11,6 @@ dnf update -y --refresh && \
 dnf swap -y systemd-standalone-sysusers systemd && \
 dnf install -y \
 anda \
-anda-srpm-macros \
-cargo4rpm \
 dnf5-plugins \
 fuse-overlayfs \
 gh \
@@ -31,7 +29,8 @@ sudo \
 terra-appstream-helper \
 terra-cabal-freeze \
 terra-cli-tools \
-terra-mock-configs  \
+terra-mock-configs \
+terra-srpm-macros-all \
 wget \
 @buildsys-build && \
 dnf clean packages dbcache
